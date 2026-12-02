@@ -1,0 +1,9 @@
+{
+  "vehiculos": [
+    {"id":1,"marca":"honda civic","modelo":"2010 ","anio":2010,"precio":500000.00},
+    {"id":2,"marca":"honda","modelo":"civic","anio":2020,"precio":1000000.00},
+    {"id":3,"marca":"TOYOTA","modelo":"CORROLLA","anio":2020,"precio":1300000.00}
+  ],
+  "clientes": [
+  ]
+}
