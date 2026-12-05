@@ -1,0 +1,8 @@
+setup ok
+before initscr
+after curs_set
+after refresh
+after input window
+before render_menu
+after render_menu
+input_getch enter
