@@ -1,0 +1,8 @@
+{
+  "vehiculos": [
+    {"id":1,"marca":"Ferrari","modelo":"Italia","anio":2020,"precio":3000000.00},
+    {"id":2,"marca":"honda","modelo":"civic","anio":2020,"precio":300000.00}
+  ],
+  "clientes": [
+  ]
+}
